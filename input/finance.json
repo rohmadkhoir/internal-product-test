@@ -1,0 +1,61 @@
+[
+  {
+    "field2": "Tanggal",
+    "field3": "Keterangan",
+    "rincian buku besar": "Nama Akun",
+    "field5": "Pemasukan (Rupiah)",
+    "Jenius, Paypal, Contra": "Pemasukan (USD)",
+    "BCA, Jenius": "Pengeluaran (IDR)",
+    "field8": "Pengeluaran (USD)",
+    "topup min saldo 1jt": "Kas Kecil (RTK)",
+    "field10": "Mandiri",
+    "field11": "BCA PT",
+    "field12": "BCA (IDR)",
+    "field13": "Jenius (IDR)",
+    "field14": "Paypal (USD)",
+    "field15": "Contra (USD)",
+    "field16": "Total (IDR)",
+    "field17": "Total (USD)",
+    "field18": "Column 1"
+  },
+  {
+    "field3": "Saldo Awal",
+    "topup min saldo 1jt": "1.000.000.000,00",
+    "field10": "1.000.000.000,00",
+    "field11": "1.000.000.000,00",
+    "field12": "1.000.000.000,00",
+    "field13": "1.000.000.000,00",
+    "field14": "1.000.000.000,00",
+    "field15": "1.000.000.000,00",
+    "field16": "4.000.000.000,00",
+    "field17": "2.000.000.000,00"
+  },
+  {
+    "field2": "30/04/2026",
+    "field3": "ART 5 Hari",
+    "BCA, Jenius": "250.000,00",
+    "topup min saldo 1jt": "999.750.000,00",
+    "field10": "1.000.000.000,00",
+    "field11": "1.000.000.000,00",
+    "field12": "1.000.000.000,00",
+    "field13": "1.000.000.000,00",
+    "field14": "1.000.000.000,00",
+    "field15": "1.000.000.000,00",
+    "field16": "4.000.000.000,00",
+    "field17": "2.000.000.000,00"
+  },
+  {
+    "field2": "01/05/2026",
+    "field3": "NTRF@1857089663 @BCA26050007912\n@ @AFR - Stimulus Digital L",
+    "field5": "33.028.301,00",
+    "topup min saldo 1jt": "999.750.000,00",
+    "field10": "1.000.000.000,00",
+    "field11": "1.033.028.301,00",
+    "field12": "1.000.000.000,00",
+    "field13": "1.000.000.000,00",
+    "field14": "1.000.000.000,00",
+    "field15": "1.000.000.000,00",
+    "field16": "4.033.028.301,00",
+    "field17": "2.000.000.000,00"
+  }
+]
